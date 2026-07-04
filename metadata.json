@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống ERP VLXD Bình An",
+  "description": "Hệ thống quản lý bán hàng, tồn kho gạch men, điều phối đội xe logistics và tính lương nhân sự cho cửa hàng vật liệu xây dựng Bình An.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
